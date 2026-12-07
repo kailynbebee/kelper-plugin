@@ -1,0 +1,12 @@
+{
+  "name": "kelper",
+  "version": "0.2.1",
+  "description": "Kelper, a household's notes held in common: file what you mention, answer from what's there, and stay quiet otherwise. Uses the Kelper connector at kelper.co/mcp.",
+  "author": {
+    "name": "Kailyn Bebee",
+    "url": "https://kelper.co"
+  },
+  "homepage": "https://kelper.co",
+  "repository": "https://github.com/kailynbebee/kelper-plugin",
+  "license": "SEE LICENSE IN LICENSE"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "kelper",
+  "description": "Kelper, a household's notes held in common, in Claude.",
+  "owner": {
+    "name": "Kailyn Bebee",
+    "url": "https://kelper.co"
+  },
+  "plugins": [
+    {
+      "name": "kelper",
+      "source": "./plugin",
+      "description": "Kelper, a household's notes held in common."
+    }
+  ]
+}
