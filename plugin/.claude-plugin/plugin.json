@@ -1,6 +1,6 @@
 {
   "name": "kelper",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Kelper, a household's notes held in common: file what you mention, answer from what's there, and stay quiet otherwise. Uses the Kelper connector at kelper.co/mcp.",
   "author": {
     "name": "Kailyn Bebee",
